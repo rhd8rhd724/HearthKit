@@ -1,7 +1,5 @@
 # HearthKit
 
-Kotlin으로 만든 가벼운 [Paper](https://papermc.io) 서버 플러그인입니다.
-야생 서버에서 자주 쓰는 편의 기능 세 가지를 하나로 묶었습니다.
 
 ## 기능
 
