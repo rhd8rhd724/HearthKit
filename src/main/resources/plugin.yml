@@ -1,0 +1,40 @@
+name: HearthKit
+version: '${version}'
+main: dev.hearthkit.HearthKit
+api-version: '1.21'
+description: Small survival quality-of-life features — homes, crop auto-replant and death coordinates.
+
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlinVersion}
+
+commands:
+  sethome:
+    description: Save your current position as a home.
+    usage: /sethome [name]
+    permission: hearthkit.home
+  home:
+    description: Teleport to one of your homes.
+    usage: /home [name]
+    permission: hearthkit.home
+  delhome:
+    description: Delete one of your homes.
+    usage: /delhome <name>
+    permission: hearthkit.home
+  homes:
+    description: List your homes.
+    usage: /homes
+    permission: hearthkit.home
+
+permissions:
+  hearthkit.home:
+    description: Use /sethome, /home, /delhome and /homes.
+    default: true
+  hearthkit.home.unlimited:
+    description: Ignore the per-player home limit.
+    default: op
+  hearthkit.replant:
+    description: Right-click fully grown crops to harvest and replant them.
+    default: true
+  hearthkit.deathlocation:
+    description: Receive your death coordinates after respawning.
+    default: true
