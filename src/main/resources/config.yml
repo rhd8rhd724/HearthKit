@@ -1,0 +1,12 @@
+homes:
+  # How many homes a player can have. Players with hearthkit.home.unlimited ignore this.
+  max-per-player: 3
+
+auto-replant:
+  # Right-click a fully grown crop to harvest it and plant it again.
+  # Sneak while clicking to skip the feature.
+  enabled: true
+
+death-location:
+  # Tell players where they died when they respawn.
+  enabled: true
